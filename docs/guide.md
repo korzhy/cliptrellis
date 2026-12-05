@@ -5,6 +5,7 @@
 - [Review and select clips](#review-and-select-clips)
 - [Work across folders](#work-across-folders)
 - [File handling](#file-handling)
+- [Help and keyboard shortcuts](#help-and-keyboard-shortcuts)
 - [Formats and playback](#formats-and-playback)
 
 ## Review and select clips
@@ -14,13 +15,13 @@
 | To do this | Use |
 | --- | --- |
 | Open a clip next to the grid | Double-click a tile by default, or select it and press **Enter**. |
-| Play, pause or step through clips | **Space** plays or pauses. **PgUp / PgDn** opens the previous or next clip. **Ctrl+M** toggles sound. |
+| Play, pause or step through clips | Click the open tile or press **Space** to pause or resume. **PgUp / PgDn** opens the previous or next clip. **Ctrl+M** toggles sound. |
 | Select several clips | **Ctrl+click** adds or removes a tile. **Shift+click** selects a range. With focus on the grid, **Ctrl+A** selects all visible results. |
-| Give candidates a rating | **Ctrl+1–5** sets a rating. **Shift+R** or **Clear rating** in the tile menu removes it. Both work on a selection. |
-| Label clips by scene | **Alt+1–5** assigns a color. **Alt+0** clears the label. **Ctrl+G** toggles grouping by color. |
+| Give candidates a rating | **Ctrl+1–6** sets a rating. **Shift+R** or **Clear rating** in the tile menu removes it. Both work on a selection. |
+| Label clips by scene | **Alt+1–9** assigns a color. **Alt+0** clears the label. **Ctrl+G** toggles grouping by color. |
 | Number candidates | Select the clips and press **N**. It numbers the unnumbered clips in the selection. If they're all numbered, **N** clears the numbers. Select a single clip and press **Shift+N** to enter a specific number. |
 | Change what comes first | Open **Sort** with **Alt+S** or drag tiles within the grid to set a manual order. **Ctrl+G** also groups clips in manual order. Toggle it off to return to the saved layout. |
-| Annotate a clip | Press **F2** on a selected tile. Move focus away or press **Enter** to save. **Esc** cancels. **Ctrl+Z / Ctrl+Y** undo and redo. |
+| Annotate a clip | Press **F2** on a selected tile. **Enter** saves a changed note and selects the next visible clip. The next clip also plays if autoplay is on. **Ctrl+Enter** saves in place, and **Shift+Enter** inserts a new line. Moving focus away saves, and **Esc** cancels. **Ctrl+Z / Ctrl+Y** undo and redo. |
 | Fit the grid | **Ctrl+Shift+F** fills the available width. Settings also offers fitting without scrolling. |
 
 Settings lets you adjust the annotation font, hide tile durations, and choose the standard resolution. Tiles mark clips that differ from **720p** by default. **Auto by folder** uses the most common resolution in a sample of the folder.
@@ -44,6 +45,12 @@ The active folder refreshes when files change. When you return to a background t
 **Moving a color group.** **Move color group to a new folder** is available in the context menu of a labeled tile. It moves the whole group on disk, including clips hidden by search, and opens its new subfolder. The clips keep their color labels, ratings and numbers.
 
 ![The tile menu in ClipTrellis offers Move color group to a new folder for a labeled clip](../images/group-en.jpg)
+
+## Help and keyboard shortcuts
+
+Press **F1** for help. Shortcuts and guidance appear side by side when there is enough room. Drag the lower-right corner to resize, or focus it and use the arrow keys. **Home** resets the size.
+
+![ClipTrellis help with two columns](../images/help-en.png)
 
 ## Formats and playback
 
