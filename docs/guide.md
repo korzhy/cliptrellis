@@ -28,6 +28,12 @@ Settings lets you adjust the annotation font, hide tile durations, and choose th
 
 **Ctrl+F** opens file name search. Multiple names or paths can be entered one per line. **F1** opens the full shortcut list.
 
+Press **Alt+S** to filter by color, rating 4+, missing rating, missing number or presence of notes. Search pauses the filter. Click **×** on the filter to clear it. When searching by list, you can copy the names that were missing.
+
+![The Rating 4+ filter shows 8 of 20 kitten clips](../images/group-en.jpg)
+
+**Duplicates and comparison.** Find exact copies and similar clips. Play two to four videos side by side, seek in sync and switch audio between them. **Cleaning up exact copies permanently deletes the extra files from disk.**
+
 ## Work across folders
 
 **Ctrl+T** or the **+** button opens a folder in a new tab. **Ctrl+Tab** switches forward and **Ctrl+Shift+Tab** switches back. Each tab keeps its search, selection, scroll position and preview position while ClipTrellis is open. A restored preview stays paused. **Ctrl+W** closes the active tab.
@@ -44,7 +50,6 @@ The active folder refreshes when files change. When you return to a background t
 
 **Moving a color group.** **Move color group to a new folder** is available in the context menu of a labeled tile. It moves the whole group on disk, including clips hidden by search, and opens its new subfolder. The clips keep their color labels, ratings and numbers.
 
-![The tile menu in ClipTrellis offers Move color group to a new folder for a labeled clip](../images/group-en.jpg)
 
 ## Help and keyboard shortcuts
 

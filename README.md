@@ -15,7 +15,9 @@
 ## Features
 
 - **Clip preview.** **Ctrl+O** opens a folder. By default, a double-click opens the preview beside the grid. Click the open tile or press **Space** to play or pause. **PgUp / PgDn** steps through clips.
-- **Labels, ratings, and order.** **Alt+1–5** assigns a color label, **Ctrl+1–5** sets a rating, and **N** numbers selected clips. The grid can be sorted by rating or number.
+- **Duplicates and comparison.** Find exact copies and similar clips. Play two to four videos side by side, seek in sync and switch audio between them.
+- **Quick filters.** Press **Alt+S** to see unrated clips or just those rated 4 and above.
+- **Labels, ratings, and order.** **Alt+1–9** assigns a color label, **Ctrl+1–6** sets a rating, and **N** numbers selected clips. The grid can be sorted by rating or number.
 - **Tile annotations.** Press **F2** to write directly on the tile. **Enter** saves a changed note and selects the next clip. **Ctrl+Enter** saves without moving. **Ctrl+Z** and **Ctrl+Y** undo and redo annotation changes.
 - **Folder tabs.** **Ctrl+T** opens a folder in a new tab and **Ctrl+Tab** switches tabs. Each tab keeps its search, selection, scroll position, and preview position for the session. A restored preview stays paused.
 - **Drag and drop to other apps.** Tiles and preview videos can be dragged into apps that accept video files, such as Clipchamp. **✓** marks a clip as used. Settings can apply that mark automatically after an accepted drop. When ClipTrellis advances automatically, the next clip opens paused.
@@ -29,7 +31,7 @@
 | Send a clip to **Used** or **Trash** | ClipTrellis hides it from the main grid. You can restore it from that section. |
 | Choose **Move color group to a new folder** | ClipTrellis moves the group on disk and opens the new subfolder. Labels, ratings and numbers move with the clips. |
 
-Permanent deletion is a separate, confirmed action inside **Trash** or **Used**. [File handling and recovery](docs/guide.md#file-handling)
+Deleting files from **Trash** or **Used** requires confirmation. Cleaning up exact copies permanently deletes the extra files from disk. [File handling and recovery](docs/guide.md#file-handling)
 
 ## Install and get help
 
