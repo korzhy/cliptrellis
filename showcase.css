@@ -742,3 +742,10 @@ kbd {
 }
 
 .theme-toggle:hover { color: var(--text-strong); }
+
+.warning { border-inline-start: 4px solid light-dark(#af480c,#ffba75); padding: .8rem 1rem; background: light-dark(#fff4e7,#30261f); color: var(--text-strong); margin: 1.5rem 0; }
+.requirements { color: var(--text-muted); max-width: 76ch; }
+#whats-new dt { color: var(--accent-text); }
+@media (min-width: 760px) { #whats-new dl { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 759px) { #whats-new dl { grid-template-columns: 1fr; } }
+h1, h2, h3 { text-wrap: balance; }

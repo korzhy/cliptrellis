@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClipTrellis — Browse, shortlist, and organize videos in folders</title>
-  <meta name="description" content="ClipTrellis is a Windows folder-based video organizer with a thumbnail grid, side-by-side preview, color labels, ratings, annotations, and drag-out handoff to your editor.">
+  <title>ClipTrellis — Pick your best takes before editing</title>
+  <meta name="description" content="Shot the same scene four times? Compare the takes side by side, rate your favorites, and drag them into your editor one at a time. The original files stay in their folder.">
   <link rel="icon" href="images/cliptrellis.png" type="image/png">
   <link rel="alternate" hreflang="en" href="index.html?lang=en">
   <link rel="alternate" hreflang="ru" href="ru/index.html">
@@ -41,8 +41,8 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container">
         <div class="hero-copy">
-          <h1 id="hero-title">Sort through your footage before you edit</h1>
-          <p class="hero-lead">Open a folder of videos and preview each clip beside the thumbnail grid. Use color labels, ratings, and notes to pick the takes you want to bring into your editor.</p>
+          <h1 id="hero-title">Pick your best takes before editing</h1>
+          <p class="hero-lead">Shot the same scene four times? Compare the takes side by side, rate your favorites, and drag them into your editor one at a time. The original files stay in their folder.</p>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://github.com/korzhy/cliptrellis/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe">
@@ -54,9 +54,9 @@
           </div>
 
           <div class="hero-meta">
-            <span>Windows x64 · .NET included</span>
+            <span>Windows 10 (21H2 or later) or 11 · x64 · .NET included</span>
             <a href="https://github.com/korzhy/cliptrellis">GitHub project</a>
-            <a href="https://github.com/korzhy/cliptrellis/releases/latest">What's new</a>
+            <a href="#whats-new">What’s new in 1.0.16</a>
           </div>
         </div>
 
@@ -78,8 +78,8 @@
         <div class="workflow-list">
           <article class="workflow-beat">
             <div class="workflow-text">
-              <h3>See the whole folder</h3>
-              <p>Adjust the thumbnail grid to fit your screen. Open other folders in tabs and return to the same selection and scroll position.</p>
+              <h3>Open a folder of footage</h3>
+              <p>Press <kbd>Ctrl+O</kbd> and choose a folder of videos to see the clips in a grid. Open another folder in a tab and return to the same selection and scroll position.</p>
             </div>
 
             <figure class="workflow-media">
@@ -91,8 +91,8 @@
 
           <article class="workflow-beat workflow-beat--reverse">
             <div class="workflow-text">
-              <h3>Preview clips beside the grid</h3>
-              <p>Double-click a tile to open the clip. Click the open tile to pause or resume. Use <kbd>PgUp</kbd> and <kbd>PgDn</kbd> to step through the folder.</p>
+              <h3>Review your takes</h3>
+              <p>Double-click a thumbnail to play the video beside the grid. Use <kbd>PgUp</kbd> and <kbd>PgDn</kbd> to step through the clips. Click the open thumbnail to pause or resume playback.</p>
             </div>
 
             <figure class="workflow-media">
@@ -104,8 +104,8 @@
 
           <article class="workflow-beat">
             <div class="workflow-text">
-              <h3>Pick the best takes</h3>
-              <p>Play two to four clips in sync. Rate your favorites, then choose Rating 4+ to keep only your top picks in the grid.</p>
+              <h3>Compare and shortlist</h3>
+              <p>Select two to four clips, right-click and choose Compare selected. Seek through them together and switch audio between clips. Give your favorites four to six stars, then press <kbd>Alt+S</kbd> and choose Rating 4+.</p>
             </div>
 
             <figure class="workflow-media">
@@ -117,9 +117,22 @@
         </div>
 
         <div class="handoff-band">
-          <h3>Drag your picks into your editor</h3>
-          <p>Drag selected thumbnails or the preview into an app that accepts video files, such as Clipchamp. The app receives the original file path. You can mark the clip as used after the drop.</p>
+          <h3>Bring a clip into your editor</h3>
+              <p>Drag one thumbnail or the video preview into an editor that accepts files, such as Clipchamp. Expand any collapsed stack first. The editor receives the original file path. Repeat for each clip you want to use.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="whats-new" aria-labelledby="news-title">
+      <div class="container">
+        <h2 id="news-title">What’s new in 1.0.16</h2>
+        <dl class="file-actions">
+            <div><dt>Find copies</dt><dd>Find exact copies and versions of the same video at different resolutions. Run a scan manually or enable automatic scanning in Settings.</dd></div>
+            <div><dt>Compare side by side</dt><dd>Play up to four clips in sync. Pause and use ← or → to step backward or forward by 0.1 seconds.</dd></div>
+            <div><dt>Quick filters</dt><dd>Press <kbd>Alt+S</kbd> to find clips with notes or see which ones you haven’t rated yet.</dd></div>
+          </dl>
+        <p class="requirements">Playback requires compatible Windows codecs. Comparison and visual matching use Windows Media Foundation decoders.</p>
+        <a href="https://github.com/korzhy/cliptrellis/releases/tag/v1.0.16">Full 1.0.16 release notes</a>
       </div>
     </section>
 
@@ -127,9 +140,10 @@
       <div class="container">
         <h2 id="files-title">What happens to the originals?</h2>
         <dl class="file-actions">
-          <div><dt>Used and Trash</dt><dd>These sections hide clips from the main grid. You can restore them or confirm permanent deletion separately.</dd></div>
-          <div><dt>Copy and move</dt><dd>Dragging a video in from Explorer copies it into the open folder. Moving a color group into a new folder moves those files on disk.</dd></div>
-        </dl>
+            <div><dt>Ratings, Used and Trash</dt><dd>Ratings, labels and notes leave the video unchanged. Used and Trash hide clips from the grid. You can restore them. Deleting files from disk in these sections requires confirmation.</dd></div>
+            <div><dt>Copying and moving</dt><dd>Dragging files from File Explorer copies them into the open folder. Moving a color group moves all active files in that group, including those hidden by search or a filter.</dd></div>
+          </dl>
+        <p class="warning"><strong>Cleaning up exact copies is permanent.</strong> The cleanup button on a tile or the toolbar deletes extra files immediately, without confirmation. Files bypass the Windows Recycle Bin. Ctrl+Z cannot restore them.</p>
         <a href="https://github.com/korzhy/cliptrellis/blob/main/docs/guide.md#file-handling">File handling and recovery</a>
       </div>
     </section>
@@ -139,9 +153,7 @@
         <div class="download-panel">
           <div class="download-primary">
             <h2 id="download-title">Download ClipTrellis for Windows</h2>
-            <p>
-              Use the standard Windows x64 installer with .NET included, or choose the compact package if .NET 10 Desktop Runtime x64 is already installed on your PC.
-            </p>
+            <p>The main installer includes .NET. Use it for a new installation or to update ClipTrellis.</p>
 
             <div class="download-actions">
               <a class="btn btn-primary" href="https://github.com/korzhy/cliptrellis/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe">
@@ -173,12 +185,12 @@
             </li>
             <li>
               <strong>Help and shortcuts</strong>
-              Press <kbd>F1</kbd> to open <a href="images/help-en.png">help and keyboard shortcuts</a>. Drag the corner to resize it.
+              Press <kbd>F1</kbd> to open <a href="images/help-en.png">help and keyboard shortcuts</a>. Drag the bottom-right corner to resize it.
             </li>
             <li>
               <strong>Release notes &amp; support</strong>
               <a href="https://github.com/korzhy/cliptrellis/releases/latest">Latest release notes</a> ·
-              <a href="https://github.com/korzhy/VideoWall-Releases/issues/new">Report an issue on GitHub</a>
+              <a href="https://github.com/korzhy/cliptrellis/issues/new">Report an issue on GitHub</a>
             </li>
           </ul>
         </div>
@@ -203,7 +215,7 @@
         <a href="https://github.com/korzhy/cliptrellis/blob/main/docs/guide.md">User guide</a>
         <a href="https://github.com/korzhy/cliptrellis">GitHub project</a>
         <a href="https://github.com/korzhy/cliptrellis/releases/latest">Releases</a>
-        <a href="https://github.com/korzhy/VideoWall-Releases/issues/new">Issues</a>
+        <a href="https://github.com/korzhy/cliptrellis/issues/new">Issues</a>
       </nav>
       <button class="theme-toggle" type="button" hidden>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
